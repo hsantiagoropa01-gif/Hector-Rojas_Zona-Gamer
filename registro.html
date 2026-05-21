@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registro</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body class="body-login">
+
+    <!-- CONTENEDOR -->
+    <div class="contenedor-login">
+
+        <!-- CAJA -->
+        <div class="caja-login">
+
+            <h1>Registrar Usuario</h1>
+
+            <!-- NUEVO USUARIO -->
+            <input type="text" id="nuevoUsuario" placeholder="Nuevo usuario">
+
+            <!-- NUEVA PASSWORD -->
+            <input type="password" id="nuevoPassword" placeholder="Nueva contraseña">
+
+            <!-- BOTON -->
+            <button onclick="registrarUsuario()">
+
+                Registrarse
+
+            </button>
+
+            <!-- VOLVER -->
+            <button onclick="volverLogin()" class="btn-registro">
+
+                Volver al Login
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zona Gamer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <h1 class="titulo">
+
+            Zona Gamer
+
+        </h1>
+
+        <p class="descripcion">
+
+            Compra productos tecnologicos de alta calidad
+
+        </p>
+
+    </header>
+
+    <!-- PRODUCTOS -->
+    <main class="contenedor-productos">
+
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="laptop.jpg" class="imagen-producto">
+
+            <h2>Laptop Gamer</h2>
+
+            <p class="precio">$3.500.000</p>
+
+            <!-- STOCK -->
+            <p class="stock" id="stock-Laptop Gamer">
+
+                Cantidad disponible: 3
+
+            </p>
+
+            <button onclick="agregarCarrito('Laptop Gamer',3500000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="audifonos gamer.jpg" class="imagen-producto">
+
+            <h2>Audifonos Gamer</h2>
+
+            <p class="precio">$250.000</p>
+
+            <p class="stock" id="stock-Audifonos Gamer">
+
+                Cantidad disponible: 5
+
+            </p>
+
+            <button onclick="agregarCarrito('Audifonos Gamer',250000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="luces.jpg" class="imagen-producto">
+
+            <h2>Luces RGB</h2>
+
+            <p class="precio">$80.000</p>
+
+            <p class="stock" id="stock-Luces RGB">
+
+                Cantidad disponible: 5
+
+            </p>
+
+            <button onclick="agregarCarrito('Luces RGB',150000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+        
+        
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="celular.jpg" class="imagen-producto">
+
+            <h2>Celular Gamer</h2>
+
+            <p class="precio">$1.800.000</p>
+
+            <p class="stock" id="stock-Celular Gamer">
+
+                Cantidad disponible: 4
+
+            </p>
+
+            <button onclick="agregarCarrito('Smartphone',1800000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="teclado.jpg" class="imagen-producto">
+
+            <h2>Teclado Gamer</h2>
+
+            <p class="precio">$180.000</p>
+
+            <p class="stock" id="stock-Teclado Gamer">
+
+                Cantidad disponible: 6
+
+            </p>
+
+            <button onclick="agregarCarrito('Teclado Gamer',180000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="mouse.jpg" class="imagen-producto">
+
+            <h2>Mouse Gamer</h2>
+
+            <p class="precio">$120.000</p>
+
+            <p class="stock" id="stock-Mouse Gamer">
+
+                Cantidad disponible: 8
+
+            </p>
+
+            <button onclick="agregarCarrito('Mouse Gamer',120000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="monitor.jpg" class="imagen-producto">
+
+            <h2>Monitor Gamer</h2>
+
+            <p class="precio">$950.000</p>
+
+            <p class="stock" id="stock-Monitor Gamer">
+
+                Cantidad disponible: 2
+
+            </p>
+
+            <button onclick="agregarCarrito('Monitor Gamer',950000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+
+        <!-- PRODUCTO -->
+        <section class="card-producto">
+
+            <img src="silla.jpg" class="imagen-producto">
+
+            <h2>Silla Gamer</h2>
+
+            <p class="precio">$780.000</p>
+
+            <p class="stock" id="stock-Silla Gamer">
+
+                Cantidad disponible: 2
+
+            </p>
+
+            <button onclick="agregarCarrito('Silla Gamer',780000)">
+                Agregar al carrito
+            </button>
+
+        </section>
+
+        
+    </main>
+
+    <!-- CARRITO -->
+    <section class="carrito">
+
+        <h2>Carrito de Compras</h2>
+
+        <ul id="lista-carrito"></ul>
+
+
+        <h3 id="total">
+
+            Total: $0
+
+        </h3>
+
+        <button class="btn-comprar" onclick="comprar()">
+
+            Finalizar Compra
+
+        </button>
+
+    </section>
+
+    <!-- BOTON SALIR -->
+    <div class="contenedor-salir">
+
+        <button class="btn-salir" onclick="cerrarSesion()">
+
+            Cerrar Sesión
+
+        </button>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+
+            Gracias por su compra
+
+        </p>
+
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
